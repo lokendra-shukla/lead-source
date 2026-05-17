@@ -1,0 +1,9 @@
+streamlit>=1.56.0
+pandas
+plotly
+sqlalchemy
+pymysql
+python-dotenv
+pyyaml
+numpy
+cryptography

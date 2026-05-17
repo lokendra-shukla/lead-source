@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.streamlit/secrets.toml
+
+# Local runtime files - keep directories, not data
+logs/*
+!logs/.gitkeep
+data/uploads/*
+data/processed/*
+data/validation_reports/*
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!data/validation_reports/.gitkeep
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Build/deploy temp
+*.zip
+*.tar.gz

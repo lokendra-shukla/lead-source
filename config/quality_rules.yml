@@ -1,0 +1,13 @@
+minimum_volume_for_decision: 20
+medium_volume_threshold: 10
+high_acceptance_threshold: 0.65
+low_acceptance_threshold: 0.35
+high_phone_validity_threshold: 0.85
+low_phone_validity_threshold: 0.60
+suspicious_fast_completion_seconds: 5
+slow_completion_seconds: 300
+state_concentration_threshold: 0.75
+pincode_concentration_threshold: 0.60
+minimum_valid_rows_for_dashboard: 10
+max_upload_file_size_mb: 1
+max_stored_uploads: 5
